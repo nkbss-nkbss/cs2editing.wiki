@@ -194,6 +194,9 @@ Launch CS2, after joining the map add bot with `[<]` (adds CT) or `[>]` (adds T)
 <details>
 <summary> How to launch CS2 through HLAE? </summary>
 
+> ## NOTE
+> this part will NOT explain recording and etc. I explain ONLY fake demos through HLAE
+
 ## Preparing
 1. Download latest release from https://github.com/advancedfx/advancedfx/releases
 
