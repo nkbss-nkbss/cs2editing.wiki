@@ -177,3 +177,16 @@ Launch CS2, after joining the map add bot with `[<]` (adds CT) or `[>]` (adds T)
 </details>
 
 </details>
+
+<details>
+<summary> How to disable plugins (if you want join VAC servers) </summary>
+
+## Change
+
+1. Find your updated `gameinfo.gi`. Rename it as you wish. For me, it will be `gameinfo_fake.gi`
+
+2. Rename `gameinfo_original.gi` to 'gameinfo.gi`
+
+3. You can join VAC servers. If still not, verify game files through Steam
+
+</details>
