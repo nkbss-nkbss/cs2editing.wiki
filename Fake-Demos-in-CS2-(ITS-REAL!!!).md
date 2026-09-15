@@ -21,7 +21,7 @@
 > `-language english` sets your game language to English
 >
 > # NOTE
-> I use configs through HLAE - it's much more convenient, since the configs won't affect the main game. I will write an editing tutorial later (maybe haha)
+> I use configs through HLAE - it's much more convenient, since the configs won't affect the main game. Below i explain, how to do it.
 
 ### Usage
 
@@ -188,5 +188,33 @@ Launch CS2, after joining the map add bot with `[<]` (adds CT) or `[>]` (adds T)
 2. Rename `gameinfo_original.gi` to 'gameinfo.gi`
 
 3. You can join VAC servers. If still not, verify game files through Steam
+
+</details>
+
+<details>
+<summary> How to launch CS2 through HLAE? </summary>
+
+## Preparing
+1. Download latest release from https://github.com/advancedfx/advancedfx/releases
+
+2. Create any folder (preferrably without cyrillic) anywhere and copy path.
+
+## Setting up HLAE
+
+1. Launch HLAE.exe
+
+2. `File` -> `Launch CS2` 
+
+3. Fill empty spaces:
+
+> file cs2.exe: `Browse...` -> `..\Counter-Strike Global Offensive 730\game\bin\win64\cs2.exe`
+>
+> Parent folder for moviemaking config - check, paste your folder from preparing step 2 
+>
+> Resolution - any, really any
+>
+> Launch options: `-console +sv_lan 1 -language -insecure`
+>
+> Save changes - check
 
 </details>
